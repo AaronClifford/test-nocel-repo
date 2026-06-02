@@ -1,0 +1,14 @@
+{
+  "name": "test-nocel-repo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nocel test app: file uploads to managed storage with metadata in Postgres",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.13.1"
+  }
+}
